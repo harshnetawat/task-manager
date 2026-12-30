@@ -1,0 +1,39 @@
+{
+  "name": "task-manager",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "next dev -p 3001",
+    "build": "prisma generate && next build --webpack",
+    "start": "next start -p 3001",
+    "seed": "tsx prisma/seed.ts",
+    "test": "node --env-file=.env tests/flows.mjs",
+    "migrate": "prisma migrate deploy"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "dependencies": {
+    "@prisma/client": "^6.19.3",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "better-auth": "^1.7.32",
+    "dotenv": "^18.0.10",
+    "lucide-react": "^1.97.0",
+    "next": "^16.5.3",
+    "playwright-core": "^1.66.1",
+    "prisma": "^6.19.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.18",
+    "typescript": "^5.9.3",
+    "zod": "^4.6.7"
+  },
+  "overrides": {
+    "deepmerge-ts": "8",
+    "effect": "3.22.1"
+  },
+  "private": true
+}
