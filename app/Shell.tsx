@@ -46,6 +46,7 @@ export function Shell<T extends { user?: User }>({
             "Request failed. Please try again.",
         );
       await refresh();
+      register(false);
       show(false);
       return true;
     } catch (e) {
